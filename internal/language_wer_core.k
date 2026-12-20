@@ -1,4 +1,4 @@
-namespace core;
+namespace language_wer_core;
 
 import std;
 
